@@ -4,7 +4,8 @@ date: 2026-11-29
 date_estimated: false
 rubric: "Ассортимент"
 description: "Какао-тёртое Origin (моносорт, fine flavor) и Standard (купаж): чем отличаются по вкусу и стабильности и под какой продукт брать каждое."
-cover: ""
+cover: "https://live.staticflickr.com/3806/13949434695_ac0ec4dc87_b.jpg"
+cover_credit: "Фото: thart2009 / CC BY 2.0 (via Openverse)"
 source_url: ""
 ---
 

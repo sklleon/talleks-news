@@ -74,9 +74,14 @@ export default async function PostPage({ params }: Params) {
       </header>
 
       {post.cover && (
-        // Обложки лежат на CDN Tilda — оптимизатор Next на статике недоступен
-        // eslint-disable-next-line @next/next/no-img-element
-        <img className="article-cover" src={post.cover} alt="" loading="lazy" />
+        <figure className="article-cover-wrap">
+          {/* Обложки лежат на внешнем CDN — оптимизатор Next на статике недоступен */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="article-cover" src={post.cover} alt="" loading="lazy" />
+          {post.coverCredit && (
+            <figcaption className="cover-credit">{post.coverCredit}</figcaption>
+          )}
+        </figure>
       )}
 
       <div

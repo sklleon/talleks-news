@@ -4,7 +4,8 @@ date: 2026-11-29
 date_estimated: false
 rubric: "Ассортимент"
 description: "Dutch Cocoa и Tulip: чем различаются линейки какао-порошка и когда какую брать. Базовый подбор по изделию и специальные задачи — глазурь, экстра-тёмный цвет."
-cover: ""
+cover: "https://live.staticflickr.com/8090/8375528851_c876ea4d77_b.jpg"
+cover_credit: "Фото: lemonfilmblog / CC BY-ND 2.0 (via Openverse)"
 source_url: ""
 ---
 

@@ -18,6 +18,9 @@ export type Post = {
   rubric: string;
   description: string;
   cover: string;
+  /** Подпись-атрибуция под обложкой: для CC-картинок (Openverse) обязательна
+   *  (правило 15). Пусто — подписи нет (например, у Pexels атрибуция не нужна). */
+  coverCredit: string;
   sourceUrl: string;
   /** Канон на другом домене. Заполняется, когда первоисточник текста —
    *  основной сайт talleks.ru, а здесь лежит копия: тогда canonical уводит
@@ -48,6 +51,7 @@ function readPost(fileName: string): Post {
     rubric: String(data.rubric ?? ''),
     description: String(data.description ?? ''),
     cover: String(data.cover ?? ''),
+    coverCredit: String(data.cover_credit ?? ''),
     sourceUrl: String(data.source_url ?? ''),
     canonicalUrl: String(data.canonical_url ?? ''),
     body: content.trim(),

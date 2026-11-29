@@ -4,7 +4,8 @@ date: 2026-11-29
 date_estimated: false
 rubric: "Ассортимент"
 description: "Переход с натурального какао-порошка на алкализованный: почему нельзя заменить один к одному, что пересчитать в разрыхлителе и как подобрать цвет."
-cover: ""
+cover: "https://live.staticflickr.com/3512/4035381345_1ddb8db368.jpg"
+cover_credit: "Фото: jamieanne / CC BY-ND 2.0 (via Openverse)"
 source_url: ""
 ---
 

@@ -4,7 +4,8 @@ date: 2026-11-29
 date_estimated: false
 rubric: "Ассортимент"
 description: "Сроки и условия хранения какао-порошка и масла: до 24 месяцев при t ≤ +20 °C и влажности ≤ 75%. Какой остаточный срок требовать на отгрузке."
-cover: ""
+cover: "https://live.staticflickr.com/5512/9558268712_84aa03a0dc_b.jpg"
+cover_credit: "Фото: Rusty Clark ~ 100K Photos / CC BY 2.0 (via Openverse)"
 source_url: ""
 ---
 

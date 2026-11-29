@@ -190,11 +190,22 @@ a {
   margin: 10px 0 12px;
 }
 
+.article-cover-wrap {
+  margin: 0 0 24px;
+}
+
 .article-cover {
   width: 100%;
   height: auto;
   border-radius: 8px;
-  margin-bottom: 24px;
+  display: block;
+}
+
+/* Подпись-атрибуция под обложкой (CC-картинки, правило 15) */
+.cover-credit {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #8a8a8a;
 }
 
 .article-body h2 {
