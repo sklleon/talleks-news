@@ -4,7 +4,8 @@ date: 2026-07-11
 date_estimated: false
 rubric: "Ассортимент"
 description: "Рафинированное (дезодорированное) и нерафинированное (натуральное) какао-масло: в чём разница по аромату и применению и когда какое брать."
-cover: "https://images.pexels.com/photos/4113364/pexels-photo-4113364.jpeg?auto=compress&cs=tinysrgb&w=1200"
+cover: "https://live.staticflickr.com/2632/4008459647_e2259f81c9_b.jpg"
+cover_credit: "Фото: Emily McCracken / CC BY 2.0 (via Openverse)"
 source_url: "https://talleks.ru/news/llbaf5drk1-kakao-maslo-rafinirovannoe-i-nerafinirov"
 canonical_url: "https://talleks.ru/news/llbaf5drk1-kakao-maslo-rafinirovannoe-i-nerafinirov"
 ---

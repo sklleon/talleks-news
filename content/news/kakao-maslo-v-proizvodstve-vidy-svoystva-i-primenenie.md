@@ -4,7 +4,8 @@ date: 2026-07-20
 date_estimated: true
 rubric: ""
 description: "Натуральное и дезодорированное какао-масло: свойства, темперирование, применение в шоколаде, покрытиях, косметике. Что учесть при оптовой закупке."
-cover: "https://images.pexels.com/photos/4113364/pexels-photo-4113364.jpeg?auto=compress&cs=tinysrgb&w=1200"
+cover: "https://upload.wikimedia.org/wikipedia/commons/d/df/Cocoa_butter_p1410148.JPG"
+cover_credit: "Фото: David Monniaux / CC BY-SA 3.0 (via Openverse)"
 source_url: "https://talleks.ru/news/kakao-maslo-primenenie/"
 canonical_url: "https://talleks.ru/news/kakao-maslo-primenenie/"
 ---

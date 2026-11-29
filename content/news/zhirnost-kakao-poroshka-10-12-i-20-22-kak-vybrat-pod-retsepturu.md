@@ -4,7 +4,8 @@ date: 2026-07-08
 date_estimated: false
 rubric: "Ассортимент"
 description: "Как жирность какао-порошка 10–12% и 20–22% влияет на вкус, текстуру и себестоимость. Что брать под промышленное производство и под премиум."
-cover: "https://images.pexels.com/photos/4113364/pexels-photo-4113364.jpeg?auto=compress&cs=tinysrgb&w=1200"
+cover: "https://live.staticflickr.com/3/3528204_726109aa8e_b.jpg"
+cover_credit: "Фото: scubadive67 / CC BY 2.0 (via Openverse)"
 source_url: "https://talleks.ru/news/lzg551ly61-zhirnost-kakao-poroshka-1012-i-2022-kak"
 canonical_url: "https://talleks.ru/news/lzg551ly61-zhirnost-kakao-poroshka-1012-i-2022-kak"
 ---
