@@ -1,5 +1,6 @@
 ---
 title: "Урожай какао в Западной Африке: перспективы рынка 2024"
+duplicate_of: "urozhay-kakao-v-zapadnoy-afrike-vliyanie-na-mirovoy-rynok-2024"
 date: 2026-11-16
 date_estimated: false
 rubric: "Рынок"

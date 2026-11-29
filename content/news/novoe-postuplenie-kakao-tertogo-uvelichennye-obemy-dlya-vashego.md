@@ -1,5 +1,6 @@
 ---
 title: "Новое поступление какао тертого: увеличенные объемы для вашего производства"
+duplicate_of: "novoe-postuplenie-uvelichennye-obemy-kakao-tertogo-na-sklade-talleks"
 date: 2026-10-15
 date_estimated: false
 rubric: "Новое поступление"

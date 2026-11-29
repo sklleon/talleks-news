@@ -23,13 +23,18 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!post) return {};
 
   const url = `${SITE_URL}/${post.slug}/`;
-  // Материал-копия указывает каноном страницу основного сайта: два домена
-  // с одним текстом иначе конкурируют друг с другом в выдаче
-  const canonical = post.canonicalUrl || url;
+  // Почти-дубль указывает каноном основную статью и уходит из индекса (noindex):
+  // так дубли не конкурируют в выдаче, но и не 404 (сервер-301 на GitHub Pages нет).
+  // Иначе — материал-копия указывает каноном основной сайт (два домена с одним
+  // текстом иначе конкурируют), а обычная статья канонит сама на себя.
+  const canonical = post.duplicateOf
+    ? `${SITE_URL}/${post.duplicateOf}/`
+    : post.canonicalUrl || url;
   return {
     title: post.title,
     description: post.description,
     alternates: { canonical },
+    ...(post.duplicateOf ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type: 'article',
       title: post.title,

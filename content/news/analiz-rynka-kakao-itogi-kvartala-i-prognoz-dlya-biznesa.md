@@ -1,5 +1,6 @@
 ---
 title: "Анализ рынка какао: итоги квартала и прогноз для бизнеса"
+duplicate_of: "itogi-i-kvartala-2024-analiz-rynka-kakao-i-prognozy-talleks-kakao"
 date: 2026-10-12
 date_estimated: false
 rubric: "Рынок"

@@ -1,5 +1,6 @@
 ---
 title: "Какао тертое: Ключ к качеству в кондитерском производстве"
+duplicate_of: "kakao-tertoe-klyuchevoy-ingredient-dlya-proizvodstva-shokolada"
 date: 2026-10-22
 date_estimated: false
 rubric: "Ассортимент"

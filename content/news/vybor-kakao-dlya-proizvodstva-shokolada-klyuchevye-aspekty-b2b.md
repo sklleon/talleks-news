@@ -1,5 +1,6 @@
 ---
 title: "Выбор какао для производства шоколада: ключевые аспекты B2B"
+duplicate_of: "vybor-kakao-dlya-proizvodstva-shokolada-klyuchevye-aspekty"
 date: 2026-11-14
 date_estimated: false
 rubric: "Ассортимент"

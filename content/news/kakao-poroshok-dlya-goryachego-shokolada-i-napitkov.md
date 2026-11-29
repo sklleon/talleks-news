@@ -1,5 +1,6 @@
 ---
 title: "Какао-порошок для горячего шоколада и напитков"
+duplicate_of: "kakao-poroshok-dlya-goryachego-shokolada-i-napitkov-kak-vybrat"
 date: 2026-11-10
 date_estimated: false
 rubric: "Ассортимент"

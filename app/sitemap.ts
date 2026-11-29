@@ -20,8 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     })),
     // Материалы с каноном на другом домене в карту не идут: заявлять адрес,
-    // который сами же объявили неканоническим, — противоречивый сигнал
-    ...posts.filter((post) => !post.canonicalUrl).map((post) => ({
+    // который сами же объявили неканоническим, — противоречивый сигнал.
+    // Почти-дубли (duplicateOf) тоже: они noindex и канонят на основную статью.
+    ...posts.filter((post) => !post.canonicalUrl && !post.duplicateOf).map((post) => ({
       url: `${SITE_URL}/${post.slug}/`,
       lastModified: post.date,
       changeFrequency: 'monthly' as const,

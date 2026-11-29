@@ -1,5 +1,6 @@
 ---
 title: "HACCP для поставщика: гарантия безопасности какао-продуктов"
+duplicate_of: "haccp-dlya-talleks-kakao-garantiya-bezopasnosti-i-kachestva-postavok"
 date: 2026-10-26
 date_estimated: false
 rubric: "Сертификация"

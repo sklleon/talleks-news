@@ -1,5 +1,6 @@
 ---
 title: "Новое поступление какао-масла: стабильность для вашего производства"
+duplicate_of: "novoe-postuplenie-kakao-masla-talleks-kakao-stabilnost-i-kachestvo"
 date: 2026-11-02
 date_estimated: false
 rubric: "Новое поступление"

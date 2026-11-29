@@ -1,5 +1,6 @@
 ---
 title: "Цены на какао-бобы: анализ текущей ситуации и прогноз рынка"
+duplicate_of: "tseny-na-kakao-boby-istoricheskie-maksimumy-i-rynochnye-tendentsii"
 date: 2026-10-29
 date_estimated: false
 rubric: "Рынок"

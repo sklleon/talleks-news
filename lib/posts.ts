@@ -21,6 +21,10 @@ export type Post = {
   /** Подпись-атрибуция под обложкой: для CC-картинок (Openverse) обязательна
    *  (правило 15). Пусто — подписи нет (например, у Pexels атрибуция не нужна). */
   coverCredit: string;
+  /** Слуг основной статьи, если эта — почти-дубль. Тогда canonical уводит на
+   *  основную и страница noindex: дубли не конкурируют в выдаче, но и не 404
+   *  (сервер-301 на GitHub Pages недоступен). Пусто — обычная статья. */
+  duplicateOf: string;
   sourceUrl: string;
   /** Канон на другом домене. Заполняется, когда первоисточник текста —
    *  основной сайт talleks.ru, а здесь лежит копия: тогда canonical уводит
@@ -52,6 +56,7 @@ function readPost(fileName: string): Post {
     description: String(data.description ?? ''),
     cover: String(data.cover ?? ''),
     coverCredit: String(data.cover_credit ?? ''),
+    duplicateOf: String(data.duplicate_of ?? ''),
     sourceUrl: String(data.source_url ?? ''),
     canonicalUrl: String(data.canonical_url ?? ''),
     body: content.trim(),
