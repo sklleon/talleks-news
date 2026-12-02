@@ -7,7 +7,7 @@ description: "Рафинированное (дезодорированное) и
 cover: "https://live.staticflickr.com/2632/4008459647_e2259f81c9_b.jpg"
 cover_credit: "Фото: Emily McCracken / CC BY 2.0 (via Openverse)"
 source_url: "https://talleks.ru/news/llbaf5drk1-kakao-maslo-rafinirovannoe-i-nerafinirov"
-canonical_url: "https://talleks.ru/news/llbaf5drk1-kakao-maslo-rafinirovannoe-i-nerafinirov"
+canonical_url: ""
 ---
 
 «Рафинированное» и «нерафинированное» какао-масло - это по сути те же два вида, что натуральное и дезодорированное, только под другими названиями. Разберём, что есть что и когда какое брать, чтобы при закупке не перепутать.

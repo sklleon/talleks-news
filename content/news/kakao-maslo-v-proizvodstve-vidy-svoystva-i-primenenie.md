@@ -7,7 +7,7 @@ description: "Натуральное и дезодорированное как�
 cover: "https://upload.wikimedia.org/wikipedia/commons/d/df/Cocoa_butter_p1410148.JPG"
 cover_credit: "Фото: David Monniaux / CC BY-SA 3.0 (via Openverse)"
 source_url: "https://talleks.ru/news/kakao-maslo-primenenie/"
-canonical_url: "https://talleks.ru/news/kakao-maslo-primenenie/"
+canonical_url: ""
 ---
 
 Какао-масло - это жир, отжатый из какао-бобов, и именно оно отвечает за текстуру, блеск и «щелчок» шоколада. Для производства важно не только качество масла, но и его тип: с ароматом какао или нейтральное - под разные изделия берут разное.

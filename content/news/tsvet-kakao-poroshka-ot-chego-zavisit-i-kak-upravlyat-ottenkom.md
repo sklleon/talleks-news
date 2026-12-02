@@ -6,7 +6,7 @@ rubric: "Ассортимент"
 description: "От чего зависит цвет какао-порошка и как управлять оттенком: алкализация, pH, подбор артикула и подмес. Палитра линейки Dutch Cocoa для технологов."
 cover: "https://images.pexels.com/photos/4113364/pexels-photo-4113364.jpeg?auto=compress&cs=tinysrgb&w=1200"
 source_url: "https://talleks.ru/news/mzdy8s6ho1-tsvet-kakao-poroshka-ot-chego-zavisit-i"
-canonical_url: "https://talleks.ru/news/mzdy8s6ho1-tsvet-kakao-poroshka-ot-chego-zavisit-i"
+canonical_url: ""
 ---
 
 Цвет готового изделия во многом задаёт сам какао-порошок, и его оттенок - не случайность, а следствие обработки. Технолог управляет цветом осознанно: выбором артикула под эталон и приёмами, которые сдвигают тон без пересчёта рецептуры.

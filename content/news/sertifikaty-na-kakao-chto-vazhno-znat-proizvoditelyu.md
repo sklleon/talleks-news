@@ -6,7 +6,7 @@ rubric: ""
 description: "Какие документы на какао нужны производству: HACCP, ISO 22000, Fairtrade, Organic, Halal, декларации ТР ТС, COA на партию. Что запрашивать до поставки."
 cover: "https://images.pexels.com/photos/7144865/pexels-photo-7144865.jpeg?auto=compress&cs=tinysrgb&w=1200"
 source_url: "https://talleks.ru/news/sertifikaty-kakao/"
-canonical_url: "https://talleks.ru/news/sertifikaty-kakao/"
+canonical_url: ""
 ---
 
 Для пищевого производства документы на сырьё - не формальность, а условие работы: аудиторы и службы качества запрашивают сертификаты до первой поставки. Полный пакет ускоряет согласование нового поставщика, а его отсутствие затягивает или срывает сделку.

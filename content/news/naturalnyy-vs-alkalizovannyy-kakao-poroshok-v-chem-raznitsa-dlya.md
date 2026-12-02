@@ -7,7 +7,7 @@ description: "Чем отличается натуральный какао от
 cover: "https://live.staticflickr.com/4047/4682997374_2e75bcb8bc_b.jpg"
 cover_credit: "Фото: skinnydiver / CC BY-SA 2.0 (via Openverse)"
 source_url: "https://talleks.ru/news/naturalnyy-vs-alkalizovannyy"
-canonical_url: "https://talleks.ru/news/naturalnyy-vs-alkalizovannyy"
+canonical_url: ""
 ---
 
 Натуральный и алкализованный какао-порошок получают из одних бобов, но ведут они себя в рецептуре по-разному: отличаются кислотностью, цветом, вкусом и реакцией с разрыхлителями. Для производства это не «что лучше», а «что подходит под изделие и отлаженную рецептуру».

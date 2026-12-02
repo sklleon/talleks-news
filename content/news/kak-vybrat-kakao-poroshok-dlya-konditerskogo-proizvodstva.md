@@ -6,7 +6,7 @@ rubric: ""
 description: "Как подобрать какао-порошок под изделие: напитки, начинки, выпечку, тёмные покрытия. pH, цвет, жирность и дозировка на линейке Dutch Cocoa и Tulip."
 cover: "https://images.pexels.com/photos/926361/pexels-photo-926361.jpeg?auto=compress&cs=tinysrgb&w=1200"
 source_url: "https://talleks.ru/news/kak-vybrat-kakao-poroshok"
-canonical_url: "https://talleks.ru/news/kak-vybrat-kakao-poroshok"
+canonical_url: ""
 ---
 
 Один и тот же какао-порошок редко подходит и для питьевого какао, и для тёмного брауни. Цвет, вкусовой профиль и поведение в рецептуре задаются степенью алкализации, pH и жирностью, и под каждое изделие набор этих параметров свой. Ниже - как технологу подобрать какао-порошок для производства по изделию, а не по общему «качеству».
