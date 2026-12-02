@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Карта 301-редиректов old→new для Cloudflare Bulk Redirects (#1216).
+"""Карта 301-редиректов old→new для Tilda (#1216).
+
+⛔ 02.12.2026: talleks.ru — сайт на Tilda (x-tilda-server, Поток = Tilda Feed)
+за DDoS-Guard, НЕ за Cloudflare. Редиректы ставятся в Tilda: Настройки сайта →
+Ещё → Редиректы (301), «откуда» — относительный путь /news/<slug>, «куда» —
+полный адрес на news.talleks.ru. Прежний премис про Cloudflare был ошибочен.
 
 GitHub Pages сервер-301 не умеет, а redirects.json приложением не используется
 (29.11.2026): прежние адреса Tilda теряют SEO-вес. Источник истины — поле
@@ -8,7 +13,8 @@ source_url каждой статьи (README: «прежний адрес на T
 Новый дом — news.talleks.ru (README: «заменяет публикацию в Поток Tilda»).
 
     python3 tools/редиректы_cloudflare.py            # печать сводки
-    python3 tools/редиректы_cloudflare.py --csv      # CSV для загрузки в Cloudflare
+    python3 tools/редиректы_cloudflare.py --tilda    # пары «путь → URL» для Tilda
+    python3 tools/редиректы_cloudflare.py --csv      # CSV (архивный формат)
 
 Загрузка владельцем: Cloudflare → домен talleks.ru → Bulk Redirects → создать
 список → Upload CSV. Status 301, Preserve query string — по вкусу (здесь off).
@@ -38,6 +44,12 @@ def карта() -> list[tuple[str, str]]:
 
 def main() -> int:
     пары = карта()
+    if "--tilda" in sys.argv:
+        import urllib.parse as up
+        for s_, d in пары:
+            path = up.urlparse(s_).path
+            print(f"{path}\t{d}")
+        return 0
     if "--csv" in sys.argv:
         w = csv.writer(sys.stdout)
         w.writerow(["source_url", "target_url", "status", "preserve_query_string"])
