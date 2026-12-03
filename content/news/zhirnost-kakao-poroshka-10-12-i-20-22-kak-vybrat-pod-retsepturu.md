@@ -1,5 +1,6 @@
 ---
 title: "Жирность какао-порошка 10–12% и 20–22%: как выбрать под рецептуру"
+duplicate_of: "zhirnost-kakao-poroshka-10-12-20-22-i-22-24-kak-vybrat-pod-retsepturu"
 date: 2026-07-08
 date_estimated: false
 rubric: "Ассортимент"

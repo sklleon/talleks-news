@@ -1,5 +1,6 @@
 ---
 title: "Алкализованный и натуральный какао-порошок: в чём разница и что выбрать"
+duplicate_of: "naturalnyy-vs-alkalizovannyy-kakao-poroshok-v-chem-raznitsa-dlya"
 date: 2026-07-25
 date_estimated: false
 rubric: "Ассортимент"

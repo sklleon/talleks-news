@@ -1,5 +1,6 @@
 ---
 title: "Какао тёртое: основа для производства высококачественного шоколада"
+duplicate_of: "kakao-tertoe-klyuchevoy-ingredient-dlya-proizvodstva-shokolada"
 date: 2026-07-27
 date_estimated: false
 rubric: "Ассортимент"

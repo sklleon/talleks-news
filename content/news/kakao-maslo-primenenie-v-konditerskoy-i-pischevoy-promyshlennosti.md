@@ -1,5 +1,6 @@
 ---
 title: "Какао-масло: применение в кондитерской и пищевой промышленности"
+duplicate_of: "kakao-maslo-klyuchevoy-ingredient-dlya-konditerskih-proizvodstv"
 date: 2026-08-13
 date_estimated: false
 rubric: "Ассортимент"

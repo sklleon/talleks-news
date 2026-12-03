@@ -1,5 +1,6 @@
 ---
 title: "Какао-масло: ключевой ингредиент в кондитерской индустрии"
+duplicate_of: "kakao-maslo-klyuchevoy-ingredient-dlya-konditerskih-proizvodstv"
 date: 2026-10-05
 date_estimated: false
 rubric: "Ассортимент"

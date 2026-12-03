@@ -1,5 +1,6 @@
 ---
 title: "Какао для шоколадных покрытий и глазурей: что выбрать"
+duplicate_of: "kakao-poroshok-dlya-shokoladnoy-glazuri-kakoy-vybrat"
 date: 2026-11-10
 date_estimated: false
 rubric: "Ассортимент"
