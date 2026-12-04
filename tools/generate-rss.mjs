@@ -16,6 +16,16 @@ const escape = (value) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
+// Дату в шапке `date: 2026-12-03` YAML парсит в объект Date (не строку), и прежний
+// шаблон `${post.date}T09:00:00+03:00` давал «Invalid Date» в каждом pubDate (#1305):
+// агрегаторы и Яндекс теряли дату материала. Приводим к ГГГГ-ММ-ДД и строкой, и
+// объектом Date; что не разобралось — пустая строка, а не выдуманная дата (правило 7).
+const toISODate = (value) => {
+  if (value instanceof Date) return Number.isNaN(value.getTime()) ? '' : value.toISOString().slice(0, 10);
+  const m = String(value ?? '').match(/\d{4}-\d{2}-\d{2}/);
+  return m ? m[0] : '';
+};
+
 const posts = fs
   .readdirSync(CONTENT_DIR)
   .filter((file) => file.endsWith('.md'))
@@ -25,7 +35,7 @@ const posts = fs
       slug: file.replace(/\.md$/, ''),
       title: data.title ?? '',
       description: data.description ?? '',
-      date: data.date ?? '',
+      date: toISODate(data.date),
     };
   })
   .sort((a, b) => (a.date < b.date ? 1 : -1))
@@ -34,12 +44,15 @@ const posts = fs
 const items = posts
   .map((post) => {
     const url = `${SITE_URL}/${post.slug}/`;
-    const pubDate = new Date(`${post.date}T09:00:00+03:00`).toUTCString();
+    // pubDate только при разобранной дате: лучше его отсутствие, чем «Invalid Date»,
+    // которое читается агрегатором как сломанная лента (#1305, правило 7).
+    const d = post.date ? new Date(`${post.date}T09:00:00+03:00`) : null;
+    const pubDateLine = d && !Number.isNaN(d.getTime())
+      ? `\n      <pubDate>${d.toUTCString()}</pubDate>` : '';
     return `    <item>
       <title>${escape(post.title)}</title>
       <link>${url}</link>
-      <guid isPermaLink="true">${url}</guid>
-      <pubDate>${pubDate}</pubDate>
+      <guid isPermaLink="true">${url}</guid>${pubDateLine}
       <description>${escape(post.description)}</description>
     </item>`;
   })
@@ -58,6 +71,20 @@ ${items}
 </rss>
 `;
 
+// Предохранитель (#1305, правило 10): с перехода на Next лента молча отдавала
+// «Invalid Date» в каждом pubDate, и никто не заметил. JS-каркаса для теста в
+// репозитории нет, поэтому сборку рвёт сам генератор: postbuild упадёт, а не
+// отгрузит битую ленту. Два условия — явный «Invalid Date» и датированная статья,
+// у которой pubDate потерялся.
+const withDate = posts.filter((post) => post.date).length;
+const pubDates = (rss.match(/<pubDate>/g) || []).length;
+if (rss.includes('Invalid Date')) {
+  throw new Error('RSS: в ленте «Invalid Date» — дата из шапки не разобралась (см. toISODate).');
+}
+if (pubDates < withDate) {
+  throw new Error(`RSS: ${withDate} статей с датой, а pubDate только ${pubDates} — часть дат потерялась.`);
+}
+
 fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
 fs.writeFileSync(OUT_FILE, rss, 'utf8');
-console.log(`RSS собран: ${posts.length} записей → ${OUT_FILE}`);
+console.log(`RSS собран: ${posts.length} записей, ${pubDates} с датой → ${OUT_FILE}`);
